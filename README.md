@@ -1,1 +1,1 @@
-![Estadísticas de GitHub de akkagg](https://github-readme-stats.vercel.app/api?username=akkagg&show_icons=true&theme=radical)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=akkagg)](https://github.com/DenverCoder1/github-readme-streak-stats)   
