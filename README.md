@@ -1,1 +1,1 @@
-[![GitHub Streak](https://streak-stats.demolab.com/?user=akkagg)](https://github.com/DenverCoder1/github-readme-streak-stats)   
+[![GitHub Streak](https://streak-stats.demolab.com/?user=akkagg&background=0d1117&ring=4361ee&fire=4895ef&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&locale=es&border_radius=12)](https://github.com/DenverCoder1/github-readme-streak-stats)   
